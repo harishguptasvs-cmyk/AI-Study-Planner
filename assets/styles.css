@@ -1,0 +1,27 @@
+/* ======================================
+   AI Study Planner Custom Theme
+====================================== */
+
+.main {
+    background-color: #F8FAFC;
+}
+
+h1 {
+    color: #2563EB;
+}
+
+h2 {
+    color: #22C55E;
+}
+
+.stButton>button {
+    background-color: #2563EB;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+}
+
+.stButton>button:hover {
+    background-color: #1D4ED8;
+}
